@@ -1,0 +1,21 @@
+# Dataset (bada file — app ko chahiye nahi, models pre-built hain)
+*.csv
+*.xlsx
+*.xls
+
+# ...lekin RFM output chhota hai, wo rakh lo
+!models/rfm_segments.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+env/
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
